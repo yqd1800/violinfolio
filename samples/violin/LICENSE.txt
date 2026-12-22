@@ -1,0 +1,7 @@
+Acoustic Solo Violin Samples (v55.mp3 – v91.mp3)
+================================================
+Rendered from MuseScore General HQ SoundFont (Preset 000:040 Violin).
+Source: MuseScore_General_Full.sf3 (musescore-general-soundfont 0.2.1)
+License: MIT License (with portions Public Domain / CC0)
+Copyright © 2018-2021 S. Christian Collins & MuseScore contributors.
+Original Fluid (R3) SoundFont Copyright © 2000-2008 Frank Wen (MIT).
