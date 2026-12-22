@@ -1,4 +1,4 @@
-const CACHE_NAME = 'violinfolio-v18';
+const CACHE_NAME = 'violinfolio-v19';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
